@@ -11,15 +11,7 @@ import SwiftUI
 struct AIChatApp: App {
     var body: some Scene {
         WindowGroup {
-            let network = URLSessionNetworkService()
-
-            let repository = ChatRepositoryImpl(network: network)
-
-            let useCase = SendChatUseCaseImpl(repository: repository)
-
-            let viewModel = ChatViewModel(sendChatUseCase: useCase)
-
-            ChatView(viewModel: viewModel)
+            SplashView()
         }
     }
 }

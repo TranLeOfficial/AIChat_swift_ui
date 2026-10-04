@@ -1,0 +1,30 @@
+[
+    {
+        "id": "conversation_1",
+        "messages": [
+            {
+                "id":"1",
+                "text":"SwiftUI là gì?",
+                "isUser":true,
+                "createdAt":"2026-07-19T12:00:00Z"
+            },
+            {
+                "id":"2",
+                "text":"SwiftUI là framework...",
+                "isUser":false,
+                "createdAt":"2026-07-19T12:00:05Z"
+            }
+        ]
+    },
+    {
+        "id":"conversation_2",
+        "messages":[
+            {
+                "id":"3",
+                "text":"Giải thích MVVM",
+                "isUser":true,
+                "createdAt":"2026-07-18T10:00:00Z"
+            }
+        ]
+    }
+]
